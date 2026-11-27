@@ -29,3 +29,32 @@ button span{animation:bob 2.8s ease-in-out infinite}
 .ticker-track span{padding-right:24px}
 @media(max-width:360px){main{padding:16px}h1{font-size:49px}.option{padding:12px 10px;min-height:48px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Colour-blocked editorial edition */
+:root{--paper:#f4ead7;--ink:#203c43;--rust:#a34232;--line:#b5ad96}
+body{background:#d6e0dc}
+main{background:var(--paper);border-inline:1px solid #b9c7bf}
+header{background:#203c43;color:#fff4dc;margin:-20px -22px 0;padding:16px 22px;border:0}
+.brand span{color:#efbc69}
+.edition{color:#d9e2d9}
+.ticker{background:#e8b965;color:#283b40;margin:0 -22px;padding:9px 0;border:0}
+#stage{height:210px;background:linear-gradient(135deg,#a8c5c6,#dce5d3,#e8bd81);background-size:220% 220%;border:1px solid #698a8a;border-radius:4px 4px 44px 4px}
+.figure{color:#203c43;background:#f4ead7;padding:4px 7px;border-radius:2px}
+.orbit{color:#a34232}
+h1{color:#203c43}
+h1 em{color:#a34232}
+button{background:#203c43;border-color:#203c43;color:#fff4dc}
+input{border-color:#789394;background:#fffaf0}
+.quiz-mode #stage,.result-mode #stage{display:block;height:150px;margin:12px 0 16px}
+.result-mode #screen{padding-top:0}
+.option{border-color:#9caea4;background:#e0e9e3;color:#203c43}
+.option:nth-child(4n+2){background:#f0d7a7;border-color:#c5a66f}
+.option:nth-child(4n+3){background:#e9c5b7;border-color:#c69a89}
+.option:nth-child(4n+4){background:#d4dce8;border-color:#a1afc1}
+.option:hover,.option:focus-visible{background:#fff4dc;border-color:#203c43}
+.option:active{background:#e8b965}
+.option:before{color:#203c43;border-color:#87968c}
+.secondary{background:#dce5dc;color:#203c43;border-color:#9caea4}
+footer{background:#203c43;color:#e9e2ce;margin:24px -22px -24px;padding:16px 22px;border:0}
+.identity{box-shadow:5px 5px 0 #203c43}
+@media(max-width:360px){header{margin:-16px -16px 0;padding:14px 16px}.ticker{margin:0 -16px}footer{margin:24px -16px -24px;padding:14px 16px}.quiz-mode #stage,.result-mode #stage{height:135px}}
