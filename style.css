@@ -178,3 +178,5 @@ button span,.app-dock button span{animation:dock-live 3s ease-in-out infinite}.a
 #ambient-ecosystem{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.58}
 main{position:relative;z-index:1}.app-dock{z-index:20}
 @media(prefers-reduced-motion:reduce){#ambient-ecosystem{display:none}}
+
+#ambient-wildlife{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.65}#claim-jamun[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){#ambient-wildlife{display:none}}
