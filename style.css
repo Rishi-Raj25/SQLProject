@@ -168,3 +168,13 @@ button span,.app-dock button span{animation:dock-live 3s ease-in-out infinite}.a
 .team-grid article:nth-child(2) .team-photo{background:#F4A258}.team-grid article:nth-child(3) .team-photo{background:#708C69}.team-photo{background:#8DD3CE}
 .app-dock button span{color:#8DD3CE}.secret-console{background:#013D5A;color:#FCF3E3}
 @keyframes ink-live{0%,100%{color:#013D5A}50%{color:#708C69}}
+
+/* Static portraits, living frames, ambient ecosystem */
+.team-photo img,.team-grid article img{animation:none!important;transition:none!important;transform:none!important}
+.team-photo:after{animation:none!important;display:none!important}
+.team-grid article{animation:none!important;transform:none!important}
+@keyframes frame-rock{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-3px)}}
+@media(prefers-reduced-motion:no-preference){.team-grid article .team-photo{animation:frame-rock 5s ease-in-out infinite;transform-origin:center;transition:box-shadow .25s}.team-grid article:nth-child(2) .team-photo{animation-delay:-1.7s}.team-grid article:nth-child(3) .team-photo{animation-delay:-3.4s}.team-grid article:hover .team-photo,.team-grid article:focus-within .team-photo{animation-duration:1.6s;box-shadow:0 7px 0 #013D5A33}}
+#ambient-ecosystem{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.58}
+main{position:relative;z-index:1}.app-dock{z-index:20}
+@media(prefers-reduced-motion:reduce){#ambient-ecosystem{display:none}}
