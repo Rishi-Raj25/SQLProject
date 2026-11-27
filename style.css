@@ -135,3 +135,27 @@ html,body{background:#292724!important;color:#d0c8ba}main{background:transparent
 /* Sand, oxblood and forest — restrained contrast */
 :root{--paper:#c6b69e;--ink:#292b26;--rust:#703b36;--line:#a79882}
 html,body{background:#c6b69e!important;color:#292b26}header,.quiz-mode header,.result-mode header{background:#c6b69e!important;color:#292b26;border-color:#a79882}.edition,.ticker,.eyebrow,.intro,small,footer,.team-intro,.team-end p,.figure,.secret-brand,.team-grid p,.back{color:#48463d}.brand span,#screen h1 em,.team-label,.egg-star{color:#703b36}#screen h1{color:#292b26}.ticker,footer,.team-end{border-color:#a79882}#start input,.option,.quiz-mode .option{background:#d2c4ae!important;color:#292b26!important;border-color:#a79882!important}input::placeholder{color:#62594c}.option:hover,.option:focus-visible,.option:active{background:#b4b6a1!important}.option:before{background:#34473e;color:#e1d5c0}#start button,#claim-jamun{background:#703b36!important;color:#e9decc!important;border-color:#703b36}.app-dock{background:#34473e;color:#e1d5c0;border-top:1px solid #34473e}.app-dock button,.app-dock button span{color:#e1d5c0}.app-dock button:active{background:#526257}.app-panel{background:#d2c4ae;color:#292b26;border-color:#a79882}.egg-dialog,.reward-sheet,.egg-toast{background:#34473e;color:#e1d5c0;border-color:#a79882}.app-panel>button,.egg-dialog button,.reward-sheet .eat-reward,.secret-console{background:#703b36;color:#e9decc}.team-grid article{background:#d2c4ae;border-color:#a79882}.team-grid h3{color:#292b26}.secondary{background:#d2c4ae;color:#292b26;border-color:#a79882}.progress,.loading-track{background:#a79882}.progress i,.loading-track i{background:#703b36}.exhibit-ticket{color:#48463d}.exhibit-ticket button{color:#e1d5c0;background:#34473e;border-color:#34473e}.reward-sheet h2,.reward-sheet h2 em,.reward-kicker{color:#e1d5c0}
+
+/* Continuous motion edition — preserve the sand palette. */
+@keyframes portrait-live{0%,100%{transform:scale(1.04) translate(0,0)}50%{transform:scale(1.16) translate(-2%,2%)}}
+@keyframes card-sway{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes text-live{0%,100%{translate:0 0}50%{translate:0 -4px}}
+@keyframes ink-live{0%,100%{color:#703b36}50%{color:#34473e}}
+@keyframes surface-live{0%,100%{background-position:0 0}50%{background-position:100% 100%}}
+@keyframes dock-live{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-4px) rotate(5deg)}}
+@keyframes button-live{0%,100%{box-shadow:0 3px 0 #292b2633}50%{box-shadow:0 6px 0 #292b2655}}
+@keyframes scan-live{0%{transform:translateY(-100%)}100%{transform:translateY(400%)}}
+@media(prefers-reduced-motion:no-preference){
+body:after{background:radial-gradient(ellipse at 20% 30%,#703b3614,transparent 55%),radial-gradient(ellipse at 80% 70%,#34473e20,transparent 55%);animation:ambient-drift 18s ease-in-out infinite alternate}
+.exhibit-doodles{opacity:.65}.exhibit-doodles span{animation:doodle-float 7s ease-in-out infinite alternate}
+#stage{background:repeating-radial-gradient(ellipse at center,transparent 0 24px,#34473e13 25px 26px,transparent 27px 45px);background-size:115% 115%;animation:surface-live 9s ease-in-out infinite}
+#screen h1 em{animation:ink-live 5s ease-in-out infinite,text-live 4s ease-in-out infinite}
+h2,.team h2{animation:text-live 5s ease-in-out infinite}.eyebrow{background-image:linear-gradient(#703b36,#703b36);background-position:left bottom;background-repeat:no-repeat;animation:underline-wave 5s ease-in-out infinite}
+.intro,.team-intro{animation:text-live 7s ease-in-out infinite}.brand span{display:inline-block;animation:text-live 2.5s ease-in-out infinite}
+.team-grid article{transform:none!important;animation:card-sway 5s ease-in-out infinite}.team-grid article:nth-child(2){animation-delay:-1.7s}.team-grid article:nth-child(3){animation-delay:-3.4s}
+.team-photo img{animation:portrait-live 7s ease-in-out infinite!important}.team-grid article:nth-child(2) img{animation-delay:-2s!important}.team-grid article:nth-child(3) img{animation-delay:-4s!important}
+.team-photo:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(transparent 35%,#e9decc25 50%,transparent 65%);animation:scan-live 6s linear infinite}
+.team-grid h3,.team-grid p{animation:text-live 5s ease-in-out infinite}
+button span,.app-dock button span{animation:dock-live 3s ease-in-out infinite}.app-dock button:nth-child(2) span{animation-delay:-.7s}.app-dock button:nth-child(3) span{animation-delay:-1.4s}.app-dock button:nth-child(4) span{animation-delay:-2.1s}
+#start button,#claim-jamun{animation:button-live 3s ease-in-out infinite}.option:before{animation:text-live 4s ease-in-out infinite}.option:nth-child(even):before{animation-delay:-2s}.figure,.secret-console{animation:text-live 4s ease-in-out infinite}.orbit{animation:orbit-spin 12s linear infinite}.identity .emoji{animation:bob 2.5s ease-in-out infinite}.collection-grid article{animation:text-live 5s ease-in-out infinite}.collection-grid article:nth-child(even){animation-delay:-2.5s}.reward-sheet h2{animation:text-live 4s ease-in-out infinite}
+}
