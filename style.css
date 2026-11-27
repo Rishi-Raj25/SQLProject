@@ -58,3 +58,10 @@ input{border-color:#789394;background:#fffaf0}
 footer{background:#203c43;color:#e9e2ce;margin:24px -22px -24px;padding:16px 22px;border:0}
 .identity{box-shadow:5px 5px 0 #203c43}
 @media(max-width:360px){header{margin:-16px -16px 0;padding:14px 16px}.ticker{margin:0 -16px}footer{margin:24px -16px -24px;padding:14px 16px}.quiz-mode #stage,.result-mode #stage{height:135px}}
+
+/* Ambient full-page motion: fixed behind all screens, never intercepts touch. */
+body{isolation:isolate;background:#e5e9df}
+body:after{content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 18% 24%,rgba(108,151,153,.25),transparent 43%),radial-gradient(ellipse at 82% 72%,rgba(210,154,100,.22),transparent 46%),radial-gradient(ellipse at 75% 12%,rgba(169,112,106,.13),transparent 40%);animation:ambient-drift 24s ease-in-out infinite alternate;will-change:transform}
+main{background:rgba(244,234,215,.78)}
+@keyframes ambient-drift{0%{transform:translate3d(-3%,-2%,0) scale(1)}50%{transform:translate3d(3%,2%,0) scale(1.08)}100%{transform:translate3d(-1%,4%,0) scale(1.03)}}
+@media(prefers-reduced-motion:reduce){body:after{animation:none!important;will-change:auto}}
