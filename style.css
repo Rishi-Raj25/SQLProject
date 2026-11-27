@@ -91,25 +91,19 @@ footer{background:transparent;color:var(--ink);border-top:1px solid #789394;marg
 #screen h1{transform:rotate(-2deg);transform-origin:left center}#screen h1 em{background:#e8b965;padding:0 .08em .08em;border-radius:45% 8% 40% 8% / 12% 20% 12% 20%}.intro{max-width:34ch}#start button{background:#a34232;border-color:#a34232;box-shadow:4px 5px 0 #203c43}#start button:active{box-shadow:1px 1px 0 #203c43}.option{border:1px solid #203c43;box-shadow:3px 4px 0 #203c43;min-height:88px}.option:active{box-shadow:1px 1px 0 #203c43}.option:before{background:#203c43;color:#fff4dc;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;flex-shrink:0}.progress{height:8px;border-radius:8px}.team-label{border-bottom-style:dashed}.team-grid article:hover{outline:2px dashed #a34232}.result-mode .identity{border-radius:16px;border:2px solid #203c43}
 @media(prefers-reduced-motion:reduce){.exhibit-doodles span{animation:none}}
 
-/* Screenprinted arcade: cobalt, vermilion, butter and ink. */
-:root{--ink:#20243d;--rust:#b52e20;--paper:#fff0c7;--line:#20243d}
-body{background:#fff0c7;color:var(--ink)}
-body:after{background:radial-gradient(ellipse at 15% 20%,#f3ad7040,transparent 42%),radial-gradient(ellipse at 85% 70%,#5265c22b,transparent 45%)}
-body:before{opacity:.07}
-main{max-width:850px}
-header{align-items:center}.secret-brand{font-size:40px;color:#273b9d}.edition{font-weight:bold}
-.ticker{background:#273b9d;color:#fff0c7;transform:rotate(-1.4deg);border:0;margin:14px -8px;padding:10px;box-shadow:3px 4px 0 #20243d}
-#stage{background:repeating-radial-gradient(ellipse at center,#273b9d12 0 1px,transparent 2px 23px);border:0;overflow:hidden}
-.figure{background:#fff0c7;border:1px solid #20243d;transform:rotate(-3deg);font-weight:bold}.egg-star{color:#b52e20}
-#screen h1{font-size:clamp(55px,12vw,108px);color:#273b9d;letter-spacing:-.075em;line-height:.95}
-#screen h1 em{background:#b52e20;color:#fff0c7;animation:bob 5s ease-in-out infinite;border-radius:0;box-shadow:5px 5px 0 #20243d;transform:rotate(2deg);padding:0 .12em .08em}
-.eyebrow{color:#273b9d;font-weight:bold;background-image:linear-gradient(#b52e20,#b52e20)}
-#start{position:relative}#start input{background:#fff9e7;border:2px solid #20243d;box-shadow:3px 3px 0 #20243d;padding:15px}
-#start button{background:#273b9d;border:2px solid #20243d;color:#fff0c7;border-radius:4px;box-shadow:5px 5px 0 #20243d}
-#choices{gap:12px}.option{border-radius:3px;min-height:88px;font-weight:700;box-shadow:4px 4px 0 #20243d}.option:nth-child(4n+1){background:#273b9d;color:#fff0c7}.option:nth-child(4n+2){background:#f2bd4f;color:#20243d}.option:nth-child(4n+3){background:#b52e20;color:#fff0c7}.option:nth-child(4n+4){background:#b9d6c0;color:#20243d}.option:before{background:#fff0c7;color:#20243d;border:1px solid #20243d}.option:hover,.option:focus-visible{background:#fff0c7;color:#20243d}
-.progress{background:#fff0c7;border:1px solid #20243d;height:10px}.progress i{background:#273b9d}
-.team-grid article{border:1px solid #20243d;box-shadow:3px 3px 0 #20243d}.team-label{color:#273b9d}.team h2{color:#273b9d}
-.exhibit-doodles span{color:#273b9d;opacity:.18}.exhibit-doodles span:nth-child(2){color:#b52e20}
-.secret-console{background:#b52e20;color:#fff0c7;border:2px solid #20243d;box-shadow:3px 3px 0 #20243d}
-.result-mode .identity{border-radius:3px;border:2px solid #20243d;box-shadow:7px 7px 0 #273b9d}.identity h2{color:#273b9d}
-@media(min-width:700px){body:not(.quiz-mode) main{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}header,.ticker,footer{grid-column:1/-1}body:not(.quiz-mode) #stage{grid-column:2;grid-row:3;height:100%;min-height:300px}body:not(.quiz-mode) #screen{grid-column:1;grid-row:3}body:not(.quiz-mode) .team{grid-column:1/-1}body:not(.quiz-mode) #screen h1{font-size:clamp(58px,8vw,88px)}}
+
+/* Kinetic museum edition — original petrol, terracotta, sage and amber. */
+#stage{background:repeating-radial-gradient(ellipse at center,#547f9114 0 1px,transparent 2px 24px);overflow:hidden}
+#stage:after{content:"";position:absolute;inset:12% 18%;border:1px dashed #78939480;border-radius:50%;pointer-events:none;animation:orbit-spin 35s linear infinite}
+.exhibit-ticket{display:flex;justify-content:space-between;align-items:center;gap:8px;border-block:1px dashed #789394;padding:8px 0;font:10px 'DM Mono',monospace;color:#203c43}
+.exhibit-ticket button{width:auto;min-height:34px;padding:6px 10px;border-radius:4px;background:#e8b965;color:#203c43;font:inherit}
+.secret-count{font-weight:bold}
+.egg-spark{position:fixed;z-index:10;pointer-events:none;color:#a34232;font-size:24px;animation:spark-away .8s ease-out forwards}
+@keyframes spark-away{to{transform:translate(var(--dx),var(--dy)) rotate(120deg) scale(.2);opacity:0}}
+.option{position:relative;min-height:88px;overflow:hidden}.option:after{display:block;content:'↗';position:absolute;right:8px;bottom:5px;opacity:.4}
+.option:nth-child(4n+1){background:#b8cbd2}.option:nth-child(4n+2){background:#e8b965}.option:nth-child(4n+3){background:#e9c5b7}.option:nth-child(4n+4){background:#b9c6a4}
+.option:hover,.option:focus-visible{background:#fff4dc}
+.team-grid article{transition:transform .3s}.team-grid article:hover{transform:rotate(0) translateY(-5px)}
+.exhibit-doodles span{opacity:.2}
+@media(min-width:700px){body:not(.quiz-mode) main{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}header,.ticker,footer,.exhibit-ticket{grid-column:1/-1}body:not(.quiz-mode) #stage{grid-column:2;grid-row:4;height:100%;min-height:300px}body:not(.quiz-mode) #screen{grid-column:1;grid-row:4}body:not(.quiz-mode) .team{grid-column:1/-1}body:not(.quiz-mode) #screen h1{font-size:clamp(58px,8vw,88px)}}
+@media(prefers-reduced-motion:reduce){.egg-spark{display:none}#stage:after{animation:none}}
